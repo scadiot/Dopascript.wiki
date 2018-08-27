@@ -21,7 +21,7 @@
 - [ ] _do while_ loop
 - [ ] _break_ instruction
 - [ ] _return_ instruction
-- [ ] Increment/decrement operators
+- [x] Increment/decrement operators
 - [ ] Negation operator
 
 ### Error management

@@ -10,7 +10,7 @@
 - [ ] Operation
   - [x] All operations
   - [x] Operators priority
-  - [ ] Stop operation whith OR or AND operations
+  - [ ] Stop operation with OR or AND operations
 - [x] Conditions
 - [x] _while_ loop
 - [ ] _for_ loop

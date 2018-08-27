@@ -5,12 +5,12 @@
   - [ ] Map
   - [ ] Date
   - [ ] Structures
-- [ ] Multiple variable on same line
+- [x] Multiple variable on same line
 - [x] Function
 
 ### Instructions
 - [x] Variable assignment
-- [ ] Declarations and assignment on same line
+- [x] Declarations and assignment on same line
 - [ ] Operations
   - [x] All operations
   - [x] Operators priority

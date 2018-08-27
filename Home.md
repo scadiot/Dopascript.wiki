@@ -1,4 +1,3 @@
 Welcome to the Dopascript wiki!
 
-[[todo]]
-[[functions]]
+## What is DopaScript

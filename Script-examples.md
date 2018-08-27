@@ -1,4 +1,4 @@
-###This script resolve the famous fibonacci sequence
+### This script resolve the famous fibonacci sequence
 ```javascript
 function fibonacci(n) 
 {

@@ -17,7 +17,7 @@
   - [ ] Stop operation with OR or AND operators
 - [x] Conditions
 - [x] _while_ loop
-- [ ] _for_ loop
+- [x] _for_ loop
 - [ ] _do while_ loop
 - [ ] _break_ instruction
 - [ ] _return_ instruction

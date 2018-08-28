@@ -4,7 +4,7 @@
   - [ ] Array
   - [ ] Map
   - [ ] Date
-  - [ ] Structures
+  - [ ] References
 - [x] Multiple variable on same line
 - [x] Function
 

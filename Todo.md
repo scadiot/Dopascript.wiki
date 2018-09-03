@@ -1,7 +1,8 @@
 ### Declarations
 - [x] Variable
   - [x] Base (numeric, string, boolean)
-  - [ ] Array
+  - [x] Array
+  - [x] Structure
   - [ ] Map
   - [ ] Date
   - [ ] References
@@ -11,10 +12,10 @@
 ### Instructions
 - [x] Variable assignment
 - [x] Declarations and assignment on same line
-- [ ] Operations
+- [x] Operations
   - [x] All operations
   - [x] Operators priority
-  - [ ] Stop operation with OR or AND operators
+  - [x] Stop operation with OR or AND operators
 - [x] Conditions
 - [x] _while_ loop
 - [x] _for_ loop
@@ -22,7 +23,7 @@
 - [ ] _break_ instruction
 - [ ] _return_ instruction
 - [x] Increment/decrement operators
-- [ ] Negation operator
+- [x] Negation operator
 
 ### Error management
 - [ ] Parsing error

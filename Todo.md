@@ -4,7 +4,7 @@
   - [x] Array
   - [x] Structure
   - [ ] Map
-  - [ ] Date
+  - [x] Date
   - [ ] References
 - [x] Multiple variable on same line
 - [x] Function
@@ -20,21 +20,21 @@
 - [x] _while_ loop
 - [x] _for_ loop
 - [ ] _do while_ loop
-- [ ] _break_ instruction
-- [ ] _return_ instruction
+- [x] _break_ instruction
+- [x] _return_ instruction
 - [x] Increment/decrement operators
 - [x] Negation operator
 
 ### Error management
-- [ ] Parsing error
-- [ ] Syntax error
+- [x] Parsing error
+- [x] Syntax error
   - [ ] Bloc not closed
 - [ ] Function or variable name already exist
-- [ ] Execution error
+- [x] Execution error
   - [ ] Error position
   - [ ] Stack overflow
-  - [ ] Function does not exist
-  - [ ] Variable does not exist
+  - [x] Function does not exist
+  - [x] Variable does not exist
 
 ### Libraries
 - [ ] String

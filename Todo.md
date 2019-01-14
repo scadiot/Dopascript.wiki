@@ -3,7 +3,7 @@
   - [x] Base (numeric, string, boolean)
   - [x] Array
   - [x] Structure
-  - [ ] Map
+  - [x] Map
   - [x] Date
   - [ ] References
 - [x] Multiple variable on same line

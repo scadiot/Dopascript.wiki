@@ -19,7 +19,7 @@
 - [x] Conditions
 - [x] _while_ loop
 - [x] _for_ loop
-- [ ] _do while_ loop
+- [x] _do while_ loop
 - [x] _break_ instruction
 - [x] _return_ instruction
 - [x] Increment/decrement operators
